@@ -1,0 +1,49 @@
+.faculty-form {
+    width: auto;
+    padding: 2rem 3rem;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+  }
+  
+  .faculty-form h2 {
+    text-align: center;
+    color: #a50021; /* Somaiya red */
+    margin-bottom: 2rem;
+  }
+  
+  .faculty-form label {
+    display: block;
+    margin-bottom: 1rem;
+    font-weight: 600;
+    color: #333;
+  }
+  
+  .faculty-form input[type="text"],
+  .faculty-form input[type="email"],
+  .faculty-form input[type="date"],
+  .faculty-form input[type="number"] {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 0.4rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+  }
+  
+  .faculty-form input:focus {
+    border-color: #a50021;
+    outline: none;
+  }
+  
+  @media (max-width: 768px) {
+    .faculty-form {
+      width: 90%;
+      padding: 1.5rem;
+    }
+  }
+  

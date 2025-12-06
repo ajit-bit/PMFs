@@ -1,0 +1,97 @@
+/* part2.css */
+
+/* General layout */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 15px;
+}
+
+/* Table styles - improved */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    border: 1px solid #ddd;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+    text-align: center;
+    padding: 0.75rem;
+    border: 1px solid #ddd; /* Lighter border color */
+    vertical-align: middle;
+}
+
+th {
+    background-color: #f1f5f9; /* light gray-blue */
+    font-weight: 600;
+    font-size: 1.1rem; /* Increased font size */
+    padding: 1rem 0.75rem; /* More vertical padding */
+    border-bottom: 2px solid #ccc; /* Stronger bottom border for headers */
+}
+
+/* Zebra striping for better readability */
+tr:nth-child(even) {
+    background-color: #f9fafb;
+}
+
+/* Input styles */
+input[type="text"],
+input[type="number"] {
+    padding: 0.5rem;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 0.375rem;
+    outline: none;
+    transition: border-color 0.2s ease-in-out;
+    box-sizing: border-box; /* Ensures padding doesn't affect width */
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus {
+    border-color: #ba1818; /* changed to red */
+    box-shadow: 0 0 0 1px #ba1818;
+}
+
+/* Button styles - changed to red */
+button {
+    background-color: #ba1818; /* changed to red */
+    color: white;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 0.375rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: 500;
+}
+
+button:hover {
+    background-color: #a01515; /* darker red on hover */
+}
+
+button:active {
+    background-color: #8f1313; /* even darker when clicked */
+    transform: translateY(1px);
+}
+
+/* Result display */
+.text-lg p {
+    margin-top: 0.5rem;
+    font-size: 1.125rem;
+}
+
+/* Container for better spacing */
+.container {
+    padding: 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Section header styling */
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid #eee;
+}
